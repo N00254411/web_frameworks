@@ -30,7 +30,14 @@
   width: 2rem;
   height: 2rem;
 }
-
+.navigation {
+  display: flex;
+  gap: 1rem;
+  top: 144.5625 rem;
+  bottom: 0;
+  height: 2.25rem;
+  color: var(--color-midnight);
+}
 .circle {
   width: 2.5rem;
   height: 2.5rem;
@@ -41,45 +48,7 @@
   top: 51.25rem ;
 }
 
-.social {
-  display: flex;
-  gap: 1rem;
-  top: 144.5625 rem;
-  bottom: 0;
-  height: 36px;
-  color: var(--color-midnight);
-}
 
-.information {
-  display: flex;
-  gap: 1rem;
-  top: 144.5625 rem;
-  bottom: 0;
-  height: 2.25rem;
-  color: var(--color-midnight);
-}
-
-.navigation {
-  display: flex;
-  gap: 1rem;
-  top: 144.5625 rem;
-  bottom: 0;
-  height: 2.25rem;
-  color: var(--color-midnight);
-}
-
-.Footer_nook{
-  position: absolute;
-  top: 8.5rem;
-  font-family: var(--font-display);
-  font-size: 3.125rem;
-  font-weight: bold;
-  line-height: 3.5rem;
-  color: var(--color-midnight);
-}
-
-footer {
-  mx-auto;
-  height: 14.125rem;
-  background-color: var(--color-bubblegum);
+li{
+  list-style: none;
 }
