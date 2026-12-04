@@ -12,23 +12,37 @@
     <link rel="icon" type="image/ico" href="images/book.jpg" />
     <title>Note Nook</title>
 </head>
-<body>
+<body class=" bg-light">
     
 <!-- Head of website -->
-    <header class="flex justify-between gap-2 bg-light-900">
+    <header class="flex justify-between p-5">
         <!-- Title of website -->
-            <a>
-                <h1 class="text-small font-bold color-midnight-900">Note Nook</h1>
+  
+            <a class="flex mx-10">
+                <h1 class="text-2xl font-bold color-midnight">Note Nook</h1>
             </a>
+      
         <!-- navigation bar -->
-        
+         <div class="flex gap-2 mx-10">
+        <a class="text-midnight text-xs bg-powder rounded-xl lg:hidden p-2 hover:bg-lilac">Home</a>
+          <a class="text-midnight text-xs bg-powder rounded-xl p-2 lg:hidden hover:bg-bubblegum">Download</a>
+            <a class="text-midnight text-xs bg-powder rounded-xl p-2 hover:bg-bubblegum">About Us</a>
+              <a class="text-midnight text-xs bg-powder rounded-xl p-2 hover:bg-bubblegum">Theme</a>
     </header>
-       
+
+   
+<hero class="flex bg-sky-100 w-full ">   
+    <div class="font-bold text-5xl text-midnight px-10 align-middle my-auto">
+        <h1>"</h1>
+        <h1>The app for summarising things you don't want to read!</h1>
+    </div>
+    <img class=" sm:hidden" src="images/phone1.png" />
+</hero>
 
 <footer class=" bg-bubblegum gap-2 absolute bottom-0 w-full p-10">
-    <div class="flex col-start-1 gap-5 pb-5 ">
+    <div class="flex  gap-2 pb-5 ">
     <a class="text-5xl font-bold text-midnight">
-        Note Nook
+        Note Nook 
     </a>
     </div>
     <div class="flex justify-space">
@@ -37,7 +51,7 @@
         <li >Our Contacts</li>
         <li >Privacy Policy</li>
     </div>
-    <div class="flex col-start-7 gap-5 absolute right-0">
+    <div class="flex  gap-2 absolute right-0 pe-10">
         <img class="w-6 h-6" src="images/facebook-brands-solid-full.svg" />
         <img class="w-6 h-6" src="images/x-twitter-brands-solid-full.svg" />
         <img class="w-6 h-6" src="images/tiktok-brands-solid-full.svg" />
